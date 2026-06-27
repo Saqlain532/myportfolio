@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+
+ 
+.body{
+  background-color: black;
+}
+
+.typing {
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid black;
+
+  animation:
+    typing 3s steps(23) forwards,
+    cursor 0.7s infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 23ch;
+  }
+}
+
+@keyframes cursor {
+  50% {
+    border-color: transparent;
+  }
+ 
+}
+
+@keyframes scrollLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+@keyframes scrollRight {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+}
+.bounce-delay-1 { animation: bounce 2s infinite -0.5s; }
+.bounce-delay-2 { animation: bounce 2s infinite -1s; }
+.bounce-delay-3 { animation: bounce 2s infinite -1.5s; }
+
+
+
+
+/* --- LEFT DIV --- */
+.animate-collide-left {
+  animation: collideLeft 4s ease-in-out infinite;
+}
+
+@keyframes collideLeft {
+  0% { transform: translate(0, 0); }
+  
+  /* 25%: Halfway down (200px). Moves Right (120%) to smash */
+  25% { transform: translate(120%, 200px); }
+  
+  /* 50%: Fully at the bottom (400px). Back to its own lane */
+  50% { transform: translate(0, 400px); }
+  
+  /* 75%: Halfway back up (200px). Smashes again */
+  75% { transform: translate(120%, 200px); }
+  
+  100% { transform: translate(0, 0); }
+}
+
+/* --- CENTER DIV --- */
+.animate-collide-center {
+  animation: collideCenter 4s ease-in-out infinite;
+}
+
+@keyframes collideCenter {
+  /* Center starts at the bottom and moves UP */
+  0% { transform: translate(0, 400px); }
+  25% { transform: translate(0, 200px); }
+  50% { transform: translate(0, 0); }
+  75% { transform: translate(0, 200px); }
+  100% { transform: translate(0, 400px); }
+}
+
+/* --- RIGHT DIV --- */
+.animate-collide-right {
+  animation: collideRight 4s ease-in-out infinite;
+}
+
+@keyframes collideRight {
+  0% { transform: translate(0, 0); }
+  
+  /* 25%: Halfway down (200px). Moves Left (-120%) to smash */
+  25% { transform: translate(-120%, 200px); }
+  
+  50% { transform: translate(0, 400px); }
+  75% { transform: translate(-120%, 200px); }
+  100% { transform: translate(0, 0); }
+}
+
+.slide-in-top{
+  animation: slideDown 1.5s cubic-bezier(1, 0, 0, 1) forwards;
+}
+
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100%{
+    transform: translateX(0);
+    opacity: 1;
+  }
+  
+}
+.slide-in-top-second{
+  animation: slideDown 1.3s cubic-bezier(0.6, -0.28, 0.735, 0.045) forwards;
+}
+
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100%{
+    transform: translateX(0);
+    opacity: 1;
+  }
+  
+}
