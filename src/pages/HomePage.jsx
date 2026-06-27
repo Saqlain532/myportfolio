@@ -50,7 +50,7 @@ const HomePage = () => {
                 
                 {/*  Action Button */}
                 <div className='pt-2'>
-                   <button onClick={()=>window.location.href = ('https://drive.google.com/file/d/1iQb0GfXVF76k3prM50y73X89_jZAHYGB/view?usp=drive_link')} 
+                   <button onClick={()=>window.location.href = ('https://drive.google.com/file/d/1u4iC9bExM3pEnQIMupA73ZgMuf8ecqeO/view?usp=drive_link')} 
                      className='text-white cursor-pointer px-8 py-3 md:text-lg font-medium bg-blue-600 hover:bg-blue-500 rounded-full hover:-translate-y-1 transition-all duration-300 shadow-[0_0_20px_rgba(37,99,235,0.3)] flex items-center gap-3'>
                       Resume <i className="fa-solid fa-download text-sm"></i>
                    </button> 
