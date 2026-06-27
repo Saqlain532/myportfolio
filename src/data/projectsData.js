@@ -49,8 +49,8 @@ export const projects = [
     title: "Personal Portfolio",
     description: "A personal portfolio website showcasing projects, skills, and experience. Implemented responsive design, smooth scrolling, and animated transitions to enhance user experience and highlight technical proficiency to potential employers.",
     tech: ["React", "Tailwind CSS", "EmailJS"],
-    github: "https://github.com/Saqlain532/Personal-portfolio/tree/main",
-    live: "https://personal-portfolio-saqlain532s-projects.vercel.app/",
+    github: "https://github.com/Saqlain532/myportfolio",
+    live: "https://saqlain-mustaque-portfolio.netlify.app/",
     image: "/portfolio.png",
   },
 ];
