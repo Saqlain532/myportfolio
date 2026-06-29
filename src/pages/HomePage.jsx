@@ -76,7 +76,7 @@ const HomePage = () => {
         <div className='w-full xl:w-1/2 border-t xl:border-t-0 xl:border-l border-slate-800 p-6 md:p-10 flex flex-col bg-slate-950/30 relative'>
             <button 
                 onClick={() => setIsAnimated(!isAnimated)}
-                className={`absolute top-6 right-6 cursor-pointer h-10 w-10 text-sm font-medium rounded-full flex items-center justify-center transition-all duration-300 shadow-lg ${isAnimated ? "bg-slate-800 text-slate-300 hover:bg-slate-700" : "bg-blue-600 text-white hover:bg-blue-500 shadow-[0_0_15px_rgba(37,99,235,0.4)]"}`}
+                className={`absolute top-6 right-6 cursor-pointer h-10 w-10 text-sm z-10 font-medium rounded-full flex items-center justify-center transition-all duration-300 shadow-lg ${isAnimated ? "bg-slate-800 text-slate-300 hover:bg-slate-700" : "bg-blue-600 text-white hover:bg-blue-500 shadow-[0_0_15px_rgba(37,99,235,0.4)]"}`}
                 title={'Toggle orbital animations'}
             >
                 {isAnimated ? '⏸' : '▶'}
