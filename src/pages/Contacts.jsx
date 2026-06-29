@@ -75,7 +75,7 @@ const Contacts = () => {
                       rel="noreferrer"
                       className="group flex items-center gap-4 p-4 bg-slate-950/40 border border-slate-800 rounded-xl hover:border-slate-600 hover:bg-slate-900 transition-all duration-300"
                     >
-                      <div className="w-12 h-12 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-500 transition-colors shadow-lg">
+                      <div className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-500 transition-colors shadow-lg">
                         <i className={`${info.icon} text-lg`}></i>
                       </div>
                       <div>
