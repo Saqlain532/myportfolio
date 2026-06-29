@@ -66,21 +66,21 @@ const Contacts = () => {
               <div className="w-full lg:w-1/3 flex flex-col gap-6">
                 <h3 className="text-xl font-bold text-slate-200 mb-2">Contact Details</h3>
                 
-                <div className="flex flex-col gap-4">
+                <div className="flex flex-col gap-4 ">
                   {contactInfo.map((info, index) => (
                     <a 
                       key={index} 
                       href={info.link}
                       target={info.icon.includes('brands') ? "_blank" : "_self"}
                       rel="noreferrer"
-                      className="group flex items-center gap-4 p-4 bg-slate-950/40 border border-slate-800 rounded-xl hover:border-slate-600 hover:bg-slate-900 transition-all duration-300"
+                      className="group flex items-center gap-4 p-4 bg-slate-950/40 border border-slate-800 rounded-xl hover:border-slate-600 hover:bg-slate-900 transition-all duration-300 overflow-auto"
                     >
-                      <div className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-500 transition-colors shadow-lg">
-                        <i className={`${info.icon} text-lg`}></i>
+                      <div className="md:h-10 md:w-10  h-8 w-8 p-2 md:p-0 lg:p-2 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-500 transition-colors shadow-lg ">
+                        <i className={`${info.icon} text-md`}></i>
                       </div>
                       <div>
                         <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">{info.label}</p>
-                        <p className="text-slate-300 font-medium group-hover:text-blue-300 transition-colors">{info.value}</p>
+                        <p className="text-slate-300 font-medium group-hover:text-blue-300 transition-colors ">{info.value}</p>
                       </div>
                     </a>
                   ))}
