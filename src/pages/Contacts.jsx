@@ -40,11 +40,11 @@ const Contacts = () => {
       <div className='flex flex-col items-center justify-center bg-slate-950 p-4 md:p-10 min-h-screen overflow-x-hidden font-sans relative'>
         
         {/* Top Notch / Camera Cutout */}
-        <div className='border-t border-l border-r border-amber-300 h-7 w-24 md:w-32 rounded-b-2xl flex justify-center items-center z-10 bg-slate-900 shadow-lg mb-[-1px]'>
+        <div className='border-t border-l border-r border-amber-300 h-7 w-24 md:w-32 rounded-b-2xl flex justify-center items-center z-10 bg-slate-900 shadow-lg mb-[-1px] '>
         <div className='h-2 w-2 md:h-3 md:w-3 rounded-full border border-amber-300 bg-black shadow-[0_0_5px_rgba(255,255,255,0.1)]'></div>
       </div>
         {/* Main Screen Container */}
-        <div className="bg-slate-900/50 backdrop-blur-xl h-[85vh] w-full max-w-7xl flex flex-col border border-amber-300 shadow-2xl shadow-blue-900/10 rounded-2xl overflow-hidden mt-12 md:mt-0 relative">
+        <div className="bg-slate-900/50 backdrop-blur-xl h-[85vh] w-full max-w-7xl flex flex-col border border-amber-300 shadow-2xl shadow-blue-900/10 rounded-2xl overflow-hidden  md:mt-0 relative">
           
           {/* Header & Navigation */}
           <div className="flex flex-col gap-6 p-6 md:p-8 border-b border-amber-300 bg-slate-950/80 backdrop-blur-md sticky top-0 z-30">

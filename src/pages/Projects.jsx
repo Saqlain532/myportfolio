@@ -16,7 +16,7 @@ const Projects = () => {
       </div>
 
         {/* Main Screen Container */}
-        <div className="bg-slate-900/50 backdrop-blur-xl h-[85vh] w-full max-w-7xl flex flex-col border border-amber-300 shadow-2xl shadow-blue-900/10 rounded-2xl overflow-hidden mt-12 md:mt-0 relative">
+        <div className="bg-slate-900/50 backdrop-blur-xl h-[85vh] w-full max-w-7xl flex flex-col border border-amber-300 shadow-2xl shadow-blue-900/10 rounded-2xl overflow-hidden  md:mt-0 relative">
           
           {/* Header & Navigation - Now stacked and sticky together */}
           <div className="flex flex-col gap-6 p-6 md:p-8 border-b border-amber-300 bg-slate-950/80 backdrop-blur-md sticky top-0 z-30">
